@@ -11,7 +11,7 @@
 ## Установка и запуск
 
 1. **Клонируйте репозиторий и перейдите в директорию проекта:**
-   - git clone 
+   - git clone https://github.com/Araelka/ShortLinksProject
    - cd url-shortener
 
 2. **Установите зависимости PHP:**
