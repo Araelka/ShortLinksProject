@@ -12,7 +12,7 @@
 
 1. **Клонируйте репозиторий и перейдите в директорию проекта:**
    - git clone https://github.com/Araelka/ShortLinksProject
-   - cd url-shortener
+   - cd ShortLinksProject
 
 2. **Установите зависимости PHP:**
     - composer install
