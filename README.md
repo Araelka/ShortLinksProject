@@ -11,22 +11,22 @@
 ## Установка и запуск
 
 1. **Клонируйте репозиторий и перейдите в директорию проекта:**
-   git clone 
-   cd url-shortener
+   - git clone 
+   - cd url-shortener
 
-2. **Установите зависимости PHP**
-    composer install
+2. **Установите зависимости PHP:**
+    - composer install
 
-3. **Настройте окружение**
+3. **Настройте окружение:**
     Скопируйте .env.example в .env и сгенерируйте ключ приложения:
-    cp .env.example .env
-    php artisan key:generate
+    - cp .env.example .env
+    - php artisan key:generate
 
 4. **Подготовьте базу данных:**
     В .env измените переменные DB_*
     Запустите мигарции:
-    php artisan migrate
+    - php artisan migrate
 
-4. **Запустите локальный сервер**
-    php artisan serve
+4. **Запустите локальный сервер:**
+    - php artisan serve
     
